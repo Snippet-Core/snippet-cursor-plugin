@@ -1,0 +1,11 @@
+{
+  "name": "snippet",
+  "version": "1.0.0",
+  "description": "Deal pitching and management for creators: find brands, pitch from Gmail, follow up and draft counters. Starter $9/month.",
+  "mcpServers": {
+    "snippet": {
+      "httpUrl": "https://usesnippet.app/api/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
