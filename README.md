@@ -72,3 +72,14 @@ A Portable Agent Plugin for [Hermes Agent](https://hermes-agent.nousresearch.com
 These assets are derived from the existing Snippet plugin logo. The padded
 variant retains the original dark tile within a transparent outer margin so it
 stays legible on light and dark surfaces.
+
+## Grok Build
+
+The Grok Build package uses `.grok-plugin/plugin.json`, `.mcp.json`, and the
+existing `skills/talent-manager/` skill. The plugin package is MIT licensed.
+Connect to the remote Streamable HTTP endpoint `https://usesnippet.app/api/mcp`
+and complete the client's OAuth flow with your Snippet account. No API keys,
+environment variables, local commands, or hooks are required. Account features
+depend on your plan. Approve the exact reply before any brand email is sent.
+
+Marketplace submission is pending; no marketplace install is claimed.
