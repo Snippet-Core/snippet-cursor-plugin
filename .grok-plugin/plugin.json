@@ -1,0 +1,16 @@
+{
+  "name": "snippet",
+  "version": "1.0.0",
+  "description": "Brand deals and sponsorships for creators: see what needs you, price offers, answer brand emails and approve your manager's moves.",
+  "author": {
+    "name": "Snippet",
+    "url": "https://usesnippet.app"
+  },
+  "homepage": "https://usesnippet.app/agents",
+  "keywords": [
+    "usesnippet",
+    "snippet talent manager"
+  ],
+  "license": "MIT",
+  "repository": "https://github.com/Snippet-Core/snippet-cursor-plugin"
+}
