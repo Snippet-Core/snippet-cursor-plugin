@@ -73,6 +73,13 @@ These assets are derived from the existing Snippet plugin logo. The padded
 variant retains the original dark tile within a transparent outer margin so it
 stays legible on light and dark surfaces.
 
+## Pitch skills
+
+`skills/pitch-a-brand/`, `skills/rate-check/` and `skills/reply-triage/` are
+plain-step playbooks for pricing and pitching a brand, checking an offer, and
+working through brand emails. They are the same SKILL.md files the Snippet MCP
+server serves over the MCP Skills extension (`skills/list`, `skills/get`).
+
 ## Grok Build
 
 The Grok Build package uses `.grok-plugin/plugin.json`, `.mcp.json`, and the
